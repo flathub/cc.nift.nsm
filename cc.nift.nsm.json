@@ -33,8 +33,8 @@
       "sources": [
         {
           "type": "archive",
-          "url": "https://github.com/nift-dev/nift/archive/refs/tags/v4.0.7.tar.gz",
-          "sha256": "412be30dfc0666298b32a1a1b980dff10c138cd585c5fa6fdbba7c2ddb1e90a5",
+          "url": "https://github.com/nift-dev/nift/archive/refs/tags/v4.22.0.tar.gz",
+          "sha256": "2f55bc30994750d838d937cf110cc2bec6da27f874e49dcd13e5fb066b0af202",
           "x-checker-data": {
             "type": "json",
             "url": "https://api.github.com/repos/nift-dev/nift/releases/latest",
@@ -76,4 +76,3 @@
     }
   ]
 }
-  
